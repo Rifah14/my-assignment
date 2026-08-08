@@ -59,7 +59,7 @@ nav a {
 .main {
     height: 500px;
 
-    background-image: url("hero.jpg");
+    background-image: url("./banner.jpg");
     background-size: cover;
     background-position: center;
 
