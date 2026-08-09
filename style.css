@@ -5,12 +5,9 @@
     box-sizing: border-box;
 }
 body {
-
     font-family: Arial, sans-serif;
     background-color: white;
 }
-
-
 
 nav {
     height: 80px;
@@ -26,7 +23,7 @@ nav {
 
 
 nav a {
-    color: #555;
+    color: hsl(0, 3%, 6%);
     text-decoration: none;
 
     font-size: 13px;
@@ -49,7 +46,7 @@ nav a {
 
     padding: 13px 35px;
 
-    border-radius: 6px;
+    border-radius: 12px;
 
     font-weight: bold;
 }
