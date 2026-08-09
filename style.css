@@ -5,7 +5,7 @@
     box-sizing: border-box;
 }
 body {
-    font-family: Arial, sans-serif;
+    font-family: Arial, Inter;
     background-color: white;
 }
 
@@ -403,9 +403,6 @@ nav a {
 
     border-top: 3px dashed #9874d5;
 }
-/* =========================
-   MISSING SECTION
-========================= */
 
 .missing {
 
@@ -427,10 +424,6 @@ nav a {
     /* Center the text */
     text-align: center;
 }
-
-
-/* Main heading */
-
 .missing h1 {
 
     color: #6936c5;
@@ -439,10 +432,6 @@ nav a {
 
     margin-bottom: 15px;
 }
-
-
-/* Subtitle */
-
 .missing p {
 
     color: #8255ce;
@@ -451,11 +440,6 @@ nav a {
 
     font-weight: bold;
 }
-
-
-/* =========================
-   FOOTER
-========================= */
 
 footer {
 
@@ -474,16 +458,10 @@ footer {
     padding: 0 110px;
 }
 
-
-/* Copyright */
-
 footer p {
 
     font-size: 14px;
 }
-
-
-/* Footer links */
 
 .footer-links {
 
@@ -491,10 +469,6 @@ footer p {
 
     gap: 30px;
 }
-
-
-/* Individual links */
-
 .footer-links a {
 
     color: #777;

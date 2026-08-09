@@ -4,3 +4,4 @@ git add .
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/Rifah14/my-assignment.git
+git push -u origin
